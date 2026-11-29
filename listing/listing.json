@@ -1,0 +1,6 @@
+{
+ "description": "A team's timing screen for racing and driving games: alerts as pit-board messages with rev lights, chat as team radio, a timing tower of recent events, a goal, a lights-out countdown, a ticker, socials, a lap timer with sectors, a position and lap counter and a pedals and wheel input overlay, on woven carbon in your team colour.",
+ "links": {
+  "source": "https://github.com/Lightair-Project/lightair-widgets-pit-wall"
+ }
+}
