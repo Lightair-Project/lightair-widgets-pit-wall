@@ -1,0 +1,50 @@
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Pit Wall: woven carbon plates with a cut corner and a team-colour strip. Barlow Condensed. */
+.w { font-family: 'Barlow Condensed', sans-serif; color: #f2f4f6; position: absolute; inset: 0; overflow: hidden; font-variant-numeric: tabular-nums; }
+.cf { background: linear-gradient(135deg, rgba(255,255,255,.06) 25%, transparent 25%) 0 0 / 8px 8px, linear-gradient(315deg, rgba(0,0,0,.4) 25%, transparent 25%) 0 0 / 8px 8px, rgba(16, 18, 22, var(--pl)); }
+.cut { clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%); }
+.st { height: 8px; background: var(--ac); flex: none; }
+.lab { color: #a9b2bc; letter-spacing: .12em; text-transform: uppercase; font-size: 20px; font-weight: 600; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+svg.ic { display: block; flex: none; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+@keyframes pw-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+.reduce-motion .pulse, .reduce-motion .eq i { animation: none !important; }
+
+.stage { display: flex; align-items: center; justify-content: center; }
+.bd { width: 780px; opacity: 0; transform: translateY(40px); transition: opacity .26s ease, transform .26s ease; }
+.bd.on { opacity: 1; transform: none; transition-duration: .35s; transition-timing-function: cubic-bezier(.2, .8, .2, 1); }
+.bd.out { opacity: 0; transform: translateY(24px); }
+.lights { display: flex; gap: 10px; padding: 16px 28px 0; }
+.lights i { display: block; width: 24px; height: 24px; border-radius: 50%; }
+.bd.on .lights i { animation: lt .05s both; }
+@keyframes lt { from { opacity: .12; } to { opacity: 1; } }
+.hdr { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 28px 0; }
+.chip { font-weight: 700; font-size: calc(24px * var(--k)); letter-spacing: .14em; color: #101216; padding: 2px 14px; text-transform: uppercase; white-space: nowrap; }
+.bdy { display: flex; align-items: flex-end; gap: 20px; padding: 8px 28px 0; }
+.nw { flex: 1; min-width: 0; }
+.nm { font-weight: 700; font-size: calc(100px * var(--k)); line-height: .95; text-transform: uppercase; }
+.vb { font-size: calc(36px * var(--k)); font-weight: 500; color: #d6dce2; margin-top: 2px; overflow-wrap: anywhere; }
+.amt { flex: none; text-align: right; min-width: 160px; max-width: 300px; }
+.amt.none { display: none; }
+.num { font-weight: 700; font-size: calc(80px * var(--k)); line-height: .95; }
+.msg { margin: 14px 28px 0; padding: 8px 14px; background: rgba(255, 255, 255, .08); font-size: calc(30px * var(--k)); font-weight: 500; overflow-wrap: anywhere; }
+.msg.none { display: none; }
+.msg img.emote { height: 1.2em; vertical-align: -.25em; }
+.chq { margin-top: 18px; height: 14px; background: repeating-conic-gradient(#f2f4f6 0 25%, #101216 0 50%) 0 0 / 14px 14px; }
+.reduce-motion .bd { transform: none; transition: opacity .2s ease; }
+.reduce-motion .bd.on .lights i { animation: none; }

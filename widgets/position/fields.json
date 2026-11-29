@@ -1,0 +1,98 @@
+{
+ "cars": {
+  "type": "number",
+  "label": "Cars in the race",
+  "value": 20,
+  "min": 2,
+  "max": 99,
+  "group": "Race"
+ },
+ "laps": {
+  "type": "number",
+  "label": "Laps in the race (0: don't show)",
+  "value": 58,
+  "min": 0,
+  "max": 999,
+  "group": "Race"
+ },
+ "lapWord": {
+  "type": "text",
+  "label": "Word for a lap",
+  "value": "Lap",
+  "group": "Race"
+ },
+ "gap": {
+  "type": "text",
+  "label": "Gap line (yours to set, empty: none)",
+  "value": "",
+  "group": "Race"
+ },
+ "posUp": {
+  "type": "button",
+  "label": "Gain a place",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "posDown": {
+  "type": "button",
+  "label": "Lose a place",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "lapUp": {
+  "type": "button",
+  "label": "Next lap",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "lapDown": {
+  "type": "button",
+  "label": "Previous lap",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset (P1, lap 1)",
+  "group": "Buttons (give these hotkeys in Automation)"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Team colour",
+  "value": "red",
+  "options": {
+   "red": "Red",
+   "blue": "Blue",
+   "yellow": "Yellow",
+   "green": "Green",
+   "custom": "Custom (below)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom team colour",
+  "value": "#FF4D2E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 88,
+  "min": 30,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

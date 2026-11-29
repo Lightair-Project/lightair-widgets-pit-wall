@@ -1,0 +1,72 @@
+{
+ "turn": {
+  "type": "slider",
+  "label": "Wheel turn at full lock (degrees)",
+  "value": 90,
+  "min": 45,
+  "max": 180,
+  "step": 5,
+  "group": "Wheel and pedals"
+ },
+ "steerLabel": {
+  "type": "text",
+  "label": "Word for the steering readout",
+  "value": "Steer",
+  "group": "Wheel and pedals"
+ },
+ "brakeLabel": {
+  "type": "text",
+  "label": "Left trigger bar",
+  "value": "Brk",
+  "group": "Wheel and pedals"
+ },
+ "throttleLabel": {
+  "type": "text",
+  "label": "Right trigger bar",
+  "value": "Thr",
+  "group": "Wheel and pedals"
+ },
+ "palette": {
+  "type": "dropdown",
+  "label": "Team colour",
+  "value": "red",
+  "options": {
+   "red": "Red",
+   "blue": "Blue",
+   "yellow": "Yellow",
+   "green": "Green",
+   "custom": "Custom (below)"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Custom team colour",
+  "value": "#FF4D2E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 88,
+  "min": 30,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

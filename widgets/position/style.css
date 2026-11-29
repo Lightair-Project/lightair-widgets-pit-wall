@@ -1,0 +1,39 @@
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Pit Wall: woven carbon plates with a cut corner and a team-colour strip. Barlow Condensed. */
+.w { font-family: 'Barlow Condensed', sans-serif; color: #f2f4f6; position: absolute; inset: 0; overflow: hidden; font-variant-numeric: tabular-nums; }
+.cf { background: linear-gradient(135deg, rgba(255,255,255,.06) 25%, transparent 25%) 0 0 / 8px 8px, linear-gradient(315deg, rgba(0,0,0,.4) 25%, transparent 25%) 0 0 / 8px 8px, rgba(16, 18, 22, var(--pl)); }
+.cut { clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%); }
+.st { height: 8px; background: var(--ac); flex: none; }
+.lab { color: #a9b2bc; letter-spacing: .12em; text-transform: uppercase; font-size: 20px; font-weight: 600; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+svg.ic { display: block; flex: none; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+@keyframes pw-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+.reduce-motion .pulse, .reduce-motion .eq i { animation: none !important; }
+
+.ps { display: flex; align-items: stretch; height: 132px; }
+.pos { flex: none; width: 170px; display: flex; align-items: baseline; justify-content: center; gap: 4px; padding-top: 10px; background: var(--ac); color: var(--ai); }
+.pos b { font-size: calc(104px * var(--k)); font-weight: 700; line-height: 1; display: block; }
+.pos b.flip { animation: flip .35s ease-out; }
+@keyframes flip { from { transform: translateY(-14px); opacity: 0; } to { transform: none; opacity: 1; } }
+.pos span { font-size: 34px; font-weight: 600; }
+.rt { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 22px; gap: 2px; }
+.lap { font-size: calc(46px * var(--k)); font-weight: 700; line-height: 1; white-space: nowrap; }
+.lap i { font-style: normal; color: #a9b2bc; font-weight: 500; }
+.gap { font-size: calc(28px * var(--k)); font-weight: 600; color: #3be07a; }
+.gap:empty { display: none; }
+.reduce-motion .pos b.flip { animation: none; }
